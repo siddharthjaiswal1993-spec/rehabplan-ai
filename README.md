@@ -142,6 +142,15 @@ See ROADMAP.md for full phased plan.
 
 ---
 
+## What I Built
+
+| Artifact | Description |
+|---|---|
+| Deployed clinical prototype | Full workflow prototype at plan-artisan-ai.lovable.app — 13 routes covering patient intake, AI draft generation, 3-panel editor, sign-off checklist, PDF output, patient portal, and trainer view |
+| Standard portfolio docs | PORTFOLIO_AUDIT, PRODUCT_THESIS, WHAT_I_BUILT, OUTCOME_MODEL, AI_PRODUCT_JUDGMENT |
+
+---
+
 ## Disclaimer
 
 This is a prototype demonstration. RehabPlan AI is a clinical decision-support tool and does not replace in-person assessment, diagnosis, or licensed clinical judgment. All plans must be reviewed and signed by a qualified clinician before delivery.
