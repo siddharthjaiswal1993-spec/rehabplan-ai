@@ -1,8 +1,10 @@
 # RehabPlan AI
 
-**AI-drafted rehab plans, signed by your clinicians.**
+**Clinical workflow prototype — AI drafts the plan, the clinician owns it.**
 
-A production-quality clinical workflow prototype for physiotherapy and rehabilitation clinics. AI generates structured rehab plan drafts — clinicians review, edit, and sign them before any patient ever sees the content.
+**Status:** Prototype · Lovable · Mock patient data and synthetic clinical scenarios
+
+A high-fidelity clinical workflow prototype for physiotherapy and rehabilitation clinics. AI generates structured rehab plan drafts — clinicians review, edit, and sign them before any patient ever sees the content.
 
 Live reference: https://plan-artisan-ai.lovable.app
 
@@ -142,6 +144,18 @@ See ROADMAP.md for full phased plan.
 
 ---
 
+## Build / Maintain / Improve / Kill
+
+**Build** — Real Claude API integration for plan generation and Supabase auth with a database-backed audit trail. The current prototype is fully front-end with mock data; production requires a persistent, auditable record of every plan version and clinician action.
+
+**Maintain** — The mandatory clinician sign-off workflow. It is not an optional step and must not be bypassed for any reason, including speed or convenience. This is the medical-legal boundary the product exists to enforce.
+
+**Improve** — Condition-specific plan templates. The current AI generates free-form plans from intake data. Structured scaffolding (ACL, rotator cuff, lower back) would improve clinical consistency, reduce required editorial changes, and create a quality floor that free-form generation cannot guarantee.
+
+**Kill** — Any feature that routes a plan to a patient before the clinician sign-off step is complete. The prototype enforces this with a visibility gate. A production system must enforce it with an access control layer, not just a UI convention.
+
+---
+
 ## What I Built
 
 | Artifact | Description |
@@ -153,4 +167,4 @@ See ROADMAP.md for full phased plan.
 
 ## Disclaimer
 
-This is a prototype demonstration. RehabPlan AI is a clinical decision-support tool and does not replace in-person assessment, diagnosis, or licensed clinical judgment. All plans must be reviewed and signed by a qualified clinician before delivery.
+This is a prototype demonstration using synthetic patient data and mock clinical scenarios. RehabPlan AI is a clinical decision-support tool and does not replace in-person assessment, diagnosis, or licensed clinical judgment. All plans must be reviewed and signed by a qualified clinician before delivery.
